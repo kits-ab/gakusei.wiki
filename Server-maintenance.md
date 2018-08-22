@@ -18,3 +18,5 @@ Ett sätt att hämta en dump är att ssh:a in på staging, kopiera en dump till 
     sudo chown <user> <backupfil>
     exit
     scp -i <path till private key> <user>@staging.daigaku.se:backup20180820.zip .
+
+En beskrivning av hur databasbackup går till finns [här](https://github.com/kits-ab/gakusei/wiki/How-backups-are-handled)
